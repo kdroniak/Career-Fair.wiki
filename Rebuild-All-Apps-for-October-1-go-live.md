@@ -1,0 +1,1 @@
+Rebuild the applications without Murad's code and triggers. 
